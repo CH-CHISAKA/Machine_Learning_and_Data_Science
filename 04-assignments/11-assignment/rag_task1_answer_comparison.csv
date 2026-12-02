@@ -1,0 +1,62 @@
+question,expected,without RAG,correct without RAG,with RAG,correct with RAG,retrieved from,right chunk retrieved
+What are the three main areas where AI is delivering value in finance functions?,Strategic planning and control; cash and working-capital management; cost optimisation.,"The three main areas where AI is delivering value in finance functions are:
+
+1. **Automation of Routine Tasks:** Streamlining high-volume, repetitive processes like accounts payable/receivable, invoice matching, and journal entries to reduce errors and save time.
+2. **Advanced Forecasting and Analytics:** Enhancing financial planning and analysis (FP&A) with predictive modeling for cash flow forecasting, budgeting, and risk assessment.
+3. **Fraud Detection and Compliance:** Continuously monitoring transactions in real-time to identify anomalies, prevent fraud, and ensure regulatory compliance.",False,"Based on the provided articles, the three main areas where finance teams are delivering the most value with AI are:
+1. Strategic planning and control
+2. Cash and working-capital management
+3. Cost optimization
+
+Source file used: `rag_ai_business_finance_corpus.txt`",True,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt",True
+What five common pitfalls can prevent organisations from scaling AI successfully?,Waiting for perfect data; trying to transform all at once; lacking a clear road map; neglecting change management; automating fragmented processes.,"Here are five common pitfalls that prevent organisations from scaling AI successfully:
+
+1. **Lack of Clear Strategy and Alignment:** Treating AI as a technology project rather than a business driver, resulting in models that solve the wrong problems or lack clear ROI.
+2. **Poor Data Quality and Infrastructure:** Operating with siloed, messy, or biased data, and lacking the modern infrastructure needed to feed and support production-grade AI models.
+3. **Ignoring Change Management and Culture:** Failing to secure user adoption, overcome employee resistance, or bridge the skills gap, leaving teams unable or unwilling to trust and use AI outputs.
+4. **Neglecting Governance, Ethics, and Risk:** Overlooking regulatory compliance, data privacy, security, and algorithmic bias, which can lead to legal penalties and reputational damage.
+5. **Treating AI as ""Deploy and Forget"":** Failing to continuously monitor, retrain, and maintain models after deployment, leading to rapid performance degradation (model drift) as real-world conditions change.",False,"Based on the provided articles, the five common pitfalls that can prevent organizations from scaling AI successfully are:
+
+1. Delaying the rewiring of processes until every data set is perfectly accurate, connected, and standardized.
+2. Trying to transform all at once (holding back until the entire function is ""AI ready"").
+3. Jumping in without a clear road map (launching pilots without direction).
+4. Neglecting change management (failing to equip teams and build buy-in for adoption).
+5. Automating fragmented processes without simplifying and standardizing core workflows first.
+
+**Source file used:** `rag_ai_business_finance_corpus.txt`",False,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt",False
+What are the six parts of the CEO agenda for thriving in the agentic age?,The new knowledge worker; recalibrating distinctiveness; reimagining value; rewiring workflows; the rise of agentic organisations; developing a learning superpower.,"The six parts of the CEO agenda for thriving in the agentic age are:
+
+1. **Reinventing the Business Model:** Shifting from human-centric products and services to AI agent-native offerings.
+2. **Transforming the Workforce:** Redesigning jobs, upskilling employees to work alongside agents, and managing the human-to-AI transition.
+3. **Establishing Agent Governance and Ethics:** Creating robust frameworks for AI autonomy, data privacy, accountability, and security.
+4. **Modernizing the Tech Stack:** Upgrading infrastructure, data pipelines, and cloud capabilities to support real-time agentic workflows.
+5. **Redefining Culture and Leadership:** Fostering agility, experimentation, and a mindset of continuous adaptation.
+6. **Ecosystem Orchestration:** Building partnerships and collaborative networks to leverage agents beyond organizational boundaries.",False,"Based on the provided context, the articles mention ""Six parts of the CEO agenda"" and discuss some specific elements within them (such as the new knowledge worker and the culture/orchestration in agentic organizations), but they do not list all six parts of the CEO agenda. 
+
+Source: `rag_ai_business_finance_corpus.txt`",False,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt",True
+"What are the five pillars of an agentic organisation, and what does the article say about human accountability?","Business model; operating model; governance; workforce, people and culture; technology and data. Human accountability and oversight remain essential.","Based on the common framework for agentic organizations (such as insights from McKinsey), here is the brief answer:
+
+**The Five Pillars of an Agentic Organisation:**
+1. **Strategy & Vision:** Clear intent and purpose for deploying AI agents.
+2. **Data & Infrastructure:** Robust, accessible, and secure data foundations.
+3. **Technology & AI Stack:** Advanced LLMs, agent orchestration frameworks, and tools.
+4. **Governance, Risk & Compliance (GRC):** Guardrails, security protocols, and ethical oversight.
+5. **Talent & Culture:** Workforce upskilling, change management, and a mindset shift toward human-AI collaboration.
+
+**Human Accountability:**
+The literature emphasizes that **humans remain fully accountable** for the outcomes produced by autonomous agents. While agents can execute tasks and make decisions, they cannot bear legal, ethical, or business responsibility. Humans must retain ""human-in-the-loop"" or ""human-on-the-loop"" oversight to monitor, validate, and take ultimate ownership of agentic actions.",False,"Based on the provided articles, the five pillars are not explicitly listed all together in a single comprehensive list, but the text mentions sections on:
+1. **Workforce, people, and culture** (Source: `rag_ai_business_finance_corpus.txt`)
+2. **Technology and data** (Source: `rag_ai_business_finance_corpus.txt`)
+
+*(Note: The provided context does not name all five pillars, only mentioning workforce/people/culture and technology/data by number/heading).*
+
+Regarding **human accountability and oversight**, the articles state that:
+* Human accountability and oversight will remain essential, but their nature will change. 
+* Instead of conducting line-by-line reviews, compliance officers and leaders will define policies, monitor outliers, and adjust the level of human involvement.
+* The challenge is finding the right balance (""sweet spot"") to manage risk without slowing agents down to human speed. 
+* The scale of agentic adoption will ultimately be capped by how much oversight capacity humans can provide, making governance a potential bottleneck to productivity.
+
+Source: `rag_ai_business_finance_corpus.txt`",False,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt",True
+What exact percentage increase in annual revenue did the articles report for companies adopting agentic AI?,The articles do not report an exact annual revenue increase for companies adopting agentic AI.,"Based on the provided context, the articles did not report an exact percentage increase in annual revenue for companies adopting agentic AI.",False,"Based on the provided articles, there is no mention of an exact percentage increase in annual revenue for companies adopting agentic AI. 
+
+Source: `rag_ai_business_finance_corpus.txt`",False,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt",-

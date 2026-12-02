@@ -1,0 +1,10 @@
+experiment,evaluation,correct,total,accuracy
+Without RAG,Five-question answer accuracy,0,5,0.0
+"RAG: embeddings, chunk 1500, k=3",Five-question answer accuracy,1,5,0.2
+"RAG: embeddings, chunk 500, k=3",Five-question answer accuracy,1,5,0.2
+"RAG: embeddings, chunk 1500, k=3",Five-question answer accuracy,1,5,0.2
+"RAG: embeddings, chunk 3000, k=3",Five-question answer accuracy,2,5,0.4
+"RAG: embeddings, chunk 1500, k=1",Five-question answer accuracy,1,5,0.2
+"RAG: embeddings, chunk 1500, k=5",Five-question answer accuracy,1,5,0.2
+"RAG: tfidf, chunk 1500, k=3",Five-question answer accuracy,1,5,0.2
+"RAG: embeddings, chunk 1500, k=3",Five-question answer accuracy,1,5,0.2

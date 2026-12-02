@@ -1,0 +1,72 @@
+question,method,answer,correct,right chunk retrieved,retrieved from
+Q1,tfidf,"Based on the provided articles, the three main areas where finance teams are delivering the most value with AI are:
+
+1. Strategic planning and control
+2. Cash and working-capital management
+3. Cost optimization
+
+**Source file:** `rag_ai_business_finance_corpus.txt`",True,True,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt"
+Q1,embeddings,"Based on the provided articles, the three main areas where finance teams are delivering the most value with AI are:
+
+1. Strategic planning and control
+2. Cash and working-capital management
+3. Cost optimization
+
+**Source file used:** `rag_ai_business_finance_corpus.txt`",True,True,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt"
+Q2,tfidf,"Based on the provided context, the articles discuss ""five common missteps that can slow things down,"" but they only explicitly identify one specific pitfall: **Waiting for perfect data** (where teams delay rewiring processes until every data set is perfectly accurate, connected, and standardized). The context does not list all five pitfalls. 
+
+Source file: `rag_ai_business_finance_corpus.txt`",False,True,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt"
+Q2,embeddings,"Based on the provided articles, the five common pitfalls that can prevent organizations from scaling AI successfully are:
+
+1. Delaying the rewiring of processes until every data set is perfectly accurate, connected, and standardized.
+2. Trying to transform all at once (holding back until the entire function is ""AI ready"").
+3. Jumping in without a clear road map (launching pilots without direction).
+4. Neglecting change management (failing to equip teams and build buy-in for adoption).
+5. Automating fragmented processes (failing to simplify and standardize core workflows first).
+
+Source used: `rag_ai_business_finance_corpus.txt`",False,False,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt"
+Q3,tfidf,"Based on the provided context, the articles mention ""Six parts of the CEO agenda,"" but the text cuts off before listing all six parts. Therefore, the articles do not provide the complete information.
+
+Source: `rag_ai_business_finance_corpus.txt`",False,True,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt"
+Q3,embeddings,"Based on the provided context, the articles mention ""Six parts of the CEO agenda"" and discuss some specific elements within them—such as focusing energies for AI and agentic, the new knowledge worker (AI as a disruptive colleague), and the culture compass/agentic organization—but the text cuts off and does not list all six parts. 
+
+Source: `rag_ai_business_finance_corpus.txt`",False,True,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt"
+Q4,tfidf,"Based on the provided context:
+
+* **Five pillars of the agentic organization:** The context mentions ""Five pillars of the agentic organization"" as a section heading and discusses related aspects (such as ""Workforce, people, and culture"" as pillar four), but the provided text cuts off and does not list all five pillars. 
+* **Human accountability:** The articles state that human accountability and oversight remain essential, but their nature will change. Rather than conducting line-by-line reviews, leaders and compliance officers will define policies, monitor outliers, and adjust the level of human involvement. The key challenge is finding the balance to manage risk without slowing agents down to human speed. Additionally, leaders should design systems where human accountability and agent speed reinforce each other rather than clash.
+
+**Source files used:** 
+* rag_ai_business_finance_corpus.txt",False,True,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt"
+Q4,embeddings,"Based on the provided context:
+
+**Five Pillars of the Agentic Organization:**
+The articles mention five pillars (though the full details of all five are not completely listed together, the specific pillars and their contexts mentioned in the text are):
+1. **Workforce, people, and culture** (Source: `rag_ai_business_finance_corpus.txt`)
+2. **Technology and data** (Source: `rag_ai_business_finance_corpus.txt`)
+*(Note: The provided text excerpts mention these two explicitly by number/name within the five pillars framework, but do not explicitly list all five names in one place).*
+
+**Human Accountability and Oversight:**
+The articles state that human accountability and oversight will remain essential, but their nature will change. Instead of conducting line-by-line reviews, compliance officers and leaders will define policies, monitor outliers, and adjust the level of human involvement. The key challenge is finding the ""sweet spot""—enough oversight to manage risk without slowing agents down to human speeds. Ultimately, the scale of agentic adoption will be limited by how much oversight capacity humans can provide, making governance a potential productivity bottleneck. 
+(Source: `rag_ai_business_finance_corpus.txt`)",False,True,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt"
+Q5,tfidf,"The provided articles do not report a specific percentage increase in annual revenue for companies adopting agentic AI. 
+
+Source: rag_ai_business_finance_corpus.txt",False,-,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt"
+Q5,embeddings,"The articles do not provide information on the percentage increase in annual revenue for companies adopting agentic AI.
+
+Source: `rag_ai_business_finance_corpus.txt`",False,-,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt"
+Q3 reworded,tfidf,"Based on the provided articles, organizations are delivering the most value with AI in the following three core finance areas:
+
+1. **Strategic planning and control** (including generating reports, accessing company data, running forecasts or scenarios, and decision support)
+2. **Cash and working-capital management** (including monitoring working capital in real time)
+3. **Cost optimization** (including surfacing new opportunities for cost savings)
+
+**Source file:** `rag_ai_business_finance_corpus.txt`",True,True,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt"
+Q3 reworded,embeddings,"Based on the provided articles, organizations have found value from AI in the following three major areas:
+
+1. **Strategic planning and control** (delivering better insights, forecasting more accurately, speeding up reporting cycles, generating reports and scenarios, and conducting root-cause analysis)
+2. **Cash and working-capital management** (monitoring working capital in real time, and scrutinizing terms and invoices for greater accuracy)
+3. **Cost optimization** (surface new opportunities for cost savings)
+
+**Source file(s) used:** 
+- `rag_ai_business_finance_corpus.txt`",True,True,"rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt, rag_ai_business_finance_corpus.txt"

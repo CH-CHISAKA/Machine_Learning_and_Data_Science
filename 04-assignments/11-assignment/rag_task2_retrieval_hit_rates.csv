@@ -1,0 +1,19 @@
+method,chunk size,k,hit rate
+tfidf,500,1,0.4
+tfidf,500,3,1.0
+tfidf,500,5,1.0
+embeddings,500,1,0.2
+embeddings,500,3,0.2
+embeddings,500,5,0.4
+tfidf,1500,1,0.6
+tfidf,1500,3,1.0
+tfidf,1500,5,1.0
+embeddings,1500,1,0.4
+embeddings,1500,3,0.8
+embeddings,1500,5,0.8
+tfidf,3000,1,0.6
+tfidf,3000,3,0.8
+tfidf,3000,5,0.8
+embeddings,3000,1,0.8
+embeddings,3000,3,1.0
+embeddings,3000,5,1.0

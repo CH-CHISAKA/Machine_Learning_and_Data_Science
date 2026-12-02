@@ -1,0 +1,405 @@
+
+
+Real-world examples reveal how finance functions apply AI to deliver faster insights, stronger controls, and measurable results.
+
+AI has dominated business headlines for the past two years, and finance functions are no exception. In a proprietary McKinsey survey of 102 CFOs across industries and global regions, 44 percent of respondents said they used gen AI for over five use cases in 2025, up from 7 percent in the previous year’s survey. Investment in AI tools is also growing: 65 percent of respondents said their organizations will increase gen AI investment in 2025; two years ago, only about a quarter of respondents said the same.
+
+
+Share
+
+Sidebar
+About the authors
+Yet the reality across the corporate landscape underscores how elusive tangible value remains: According to one study, only about 5 percent of AI pilots have translated into meaningful P&L impact.1 Poor outcomes are largely due to pilots breaking down under real-world conditions, failing to adapt as new data emerges, and remaining poorly integrated into core processes.
+
+Some finance teams, however, are successfully using AI, gen AI—and increasingly, agentic AI—to boost efficiency, improve insights, and offload time-consuming manual tasks (see sidebar, “A guide to automation and AI terms.”) Rather than relying on isolated pilots, these organizations apply AI across foundational finance domains. We have observed some CFOs and their teams using AI to forecast more accurately, monitor working capital in real time, speed up reporting cycles, and surface new opportunities for cost savings. These efforts are enabling them to become more agile, forward looking, and aligned with the needs of their organizations.
+
+
+Share
+
+Sidebar
+A guide to automation and AI terms
+This article examines three areas where, based on our experience, finance teams are delivering the most value with AI: strategic planning and control, cash and working-capital management, and cost optimization. Each section includes case studies that illustrate how leading organizations use gen AI and agentic systems to improve how finance functions operate. Finally, we identify five common missteps that can slow things down and what it takes to get past them.
+
+Strategic planning and control: How AI can deliver better insights
+Decision support tools, powered by a combination of predictive analytics and gen AI, make it faster and easier to access company data, generate reports, and run forecasts or scenarios. These tools support finance leaders and their teams while also making data more accessible to decision-makers across the business. Typically, AI tools combine a few common capabilities: alerts that help finance leaders focus their time and attention, interactive root-cause analysis that helps the user understand what’s influencing performance, and alternative scenarios to consider. AI is suited for these tasks because it’s particularly good at integrating multiple layers of information—such as from external, financial, and operational sources—into a cohesive view.
+
+For example, at a global consumer goods company, a gen AI assistant helps finance professionals deliver insights on budget variances to business leaders in different divisions and markets. The tool replaces manual number crunching, saving an estimated 30 percent of finance professionals’ time.
+
+In another example, a global biopharma company’s decision support agent, enabled by gen AI and agentic AI, cuts in half the time the finance team needs to make resource allocation decisions. Instead of manually pulling reports and stitching together insights across functions, the team now generates complex scenarios using natural language during monthly planning sessions. The AI tool integrates data from multiple sources—including customer-relationship-management systems, financials, and marketing mix analytics—to surface performance alerts (for example, when there is overspending against budget or declining ROI in specific channels). It also provides root-cause analysis (for example, “The problem stems from cost category A in region Y”). The tool then suggests data-driven action steps (for example, “Based on recent ROIs and forecasts, consider shifting 10 percent of the sales force budget to digital marketing to encourage higher growth”).
+
+Finally, at a large North American financial institution, a gen AI tool helps generate first drafts of reports that document internal risk model requirements and updates. The tool also assists in generating market-specific risk models by combining internal data with public sources, streamlining what was once a time-intensive process.
+
+Specific AI implementation varies by organization, of course. Across a handful of finance functions where it has been adopted robustly, we have observed that finance professionals spend 20 to 30 percent less time crunching data. They devote the saved time to their role as business partners who support strategy execution. By quickly generating customized reports that maintain appropriate security and hierarchical-access controls, AI tools also make it easier for finance departments to provide insights across their organizations.
+
+Cash and working capital management: How AI scrutinizes terms and invoices for greater accuracy
+AI-powered agentic workflows are enabling the next level of automation in both payable and receivable processes, helping make procurement and other back-office teams more efficient.
+
+For example, a global biotech company introduced invoice-to-contract compliance using an agentic AI system that ingests contracts and invoices throughout the year and checks that all contract terms are correctly applied. This approach helps prevent value leakage when vendors miss or misapply terms such as early payment discounts, tiered pricing, and volume rebates. It runs alongside preexisting automation, extending coverage across the full range of the company’s spend base and reducing the need for manual monitoring of high-value contracts. The system is able to interpret each vendor contract and its terms, track incoming invoices for compliance, and identify issues that emerge only across multiple invoices, such as when cumulative purchase volumes trigger eligibility for a lower-priced tier.
+
+By using this AI system, the company identified contract leakage equal to approximately 4 percent of total spend (a level of leakage that is not uncommon in the industry). This translated into a clear opportunity to recover lost value and improve margin performance. To put this in a hypothetical context, for a company with a nominal spend of $1 billion, closing that gap could result in a recurring margin improvement of $40 million.
+
+Cost optimization: How AI finds savings by analyzing granular spending
+AI can simplify the time-consuming task of categorizing detailed costs by analyzing complex invoices and purchase orders and organizing them into clear, structured categories. With better visibility, finance teams can apply advanced algorithms to spot anomalies and areas of waste.
+
+To better understand and control its indirect-spend base, a large European financial institution set out to identify hidden inefficiencies across its operations. It began by collecting invoice-level data from thousands of suppliers and organizing it into a detailed cost taxonomy with four levels of increasing detail and approximately 400 subcategories. To efficiently process and classify this data, the organization used a combination of large language models and advanced analytics. With the structured data set in place, it surfaced cost inefficiencies by applying both automated and semiautomated methods (for which an expert reviewed the output) for anomaly and pattern detection. This analysis revealed specific opportunities to reduce costs and cost waste in areas such as energy usage, travel and transport, and facility management. While each category delivered modest savings on its own, together they helped reduce costs by approximately 10 percent of a multibillion-euro spend base.
+
+Another large European company in the packaging industry gained better control over a fragmented supplier base by using gen AI to categorize more than 10,000 suppliers. Management had historically focused on top-spend vendors, while numerous smaller suppliers—many in indirect-spend categories—remained poorly understood. Using gen AI, the company classified all suppliers with greater accuracy, identifying patterns and overlaps that had previously gone unnoticed. This enhanced visibility helped uncover cost-saving opportunities and optimize procurement strategies. The categorization also revealed gaps in supplier diversity, enabling the company to expand sourcing in underserved areas.
+
+Overcoming barriers to scaling AI in finance
+To capture AI’s potential in finance, teams will need to do more than add new tools on top of old ways of working. They must rewire core processes, talent, and technology so that adoption takes hold and creates value. Along the way, progress can be slowed or stalled by these common pitfalls:
+
+Waiting for perfect data. Some teams delay rewiring processes until every data set is perfectly accurate, connected, and standardized. In practice, finance teams can create value by delivering use cases that work with today’s data while also strengthening data foundations.
+Trying to transform all at once. Holding back until the entire function is “AI ready” slows progress. The better path is to transform domain by domain, building momentum and capabilities that deliver sustainable results.
+Jumping in without a clear road map. Pilots launched without direction rarely scale. Finance leaders need a road map tied to their business priorities, with clear choices of which use cases to pursue first and which to take on next. Use cases should also be supported by the technical talent that can help them succeed.
+Neglecting change management. The biggest barrier is often adoption, not technology. Equipping teams and building buy-in are essential for capturing and sustaining impact.
+Automating fragmented processes. Without simplifying and standardizing core workflows first, AI only adds to the complexity. Removing unnecessary steps and making processes consistent across teams allows technology to scale effectively.
+Avoiding these pitfalls requires a clear vision, strong business alignment, and a focus on practical execution. Finance leaders who approach AI with a strategy rooted in business needs are best positioned to achieve enduring impact.
+
+As AI adoption broadens, the difference between pilots that fizzle and those that create lasting value is becoming clear. As the case studies in this article show, the companies achieving results are the ones that tie AI to specific business needs, streamline core processes, and use the technology to free up capacity for higher-value work. For CFOs, the message is unequivocal: The opportunity is real, but capturing it requires moving beyond experimentation to disciplined execution anchored in business priorities.
+
+How relevant and useful is this article for you?
+
+
+
+
+
+About the author(s)
+Alexander Sukharevsky is a senior partner in McKinsey’s London office, where Andrea Tricoli is an associate partner; Andy West is a senior partner in the Boston office; and Cristina Catania is a senior partner in the Milan office, where Davide Grande is a partner.
+
+The authors wish to thank Christian Grube, Edward Woodcock, Holger Harreis, Kayvaun Rowshankish, Michele Tam, Noam Weizman, Phillip Wittenberg, Sami Shariff, Tim Koller, and Victor Parmar for their contributions to this article.
+
+This article was edited by Katy McLaughlin, an executive editor in the Southern California office.
+
+
+Skip to main content
+QuantumBlack
+AskMck-new-logoAskMck-close-icon
+AskMck-new-logo
+
+==========================================================================================
+
+The Big Rethink: An agenda for thriving in the agentic age
+
+Share
+Print
+
+Download
+Save
+
+The Big Rethink: An agenda for thriving in the agentic age
+October 14, 2025 | Article
+
+
+Share
+Print
+
+Download
+Save
+CEOs need a new agenda to help them and their organizations navigate the key questions around AI, particularly agentic AI.
+
+DOWNLOADS
+Article (6 pages)
+Has there been a technology innovation in recent memory that has engendered more wildly divergent thinking than agentic AI? We’re hard-pressed to think of one.
+
+Depending on who you talk to or what you read, AI agents—systems based on gen AI foundation models that can act in the world and execute multistep processes—will lead to a utopia of productivity. Or displace huge swaths of the labor force. Or lead to robots running the world. Or provide everyone with a superpower. Or all of the above.
+
+To receive alerts on AI topics, sign up here.
+To prepare for this uncertain future, executives will need to strip away the emotion from the conversation. Promises are everywhere; critical thinking, however, is in short supply.
+
+The potential of agentic AI certainly appears significant, especially as the technology continues its torrid pace of improvement. It is poised to transform knowledge work and reshape the nature of competition.
+
+But—and pardon us for turning to Spider-Man here for inspiration—with great power comes great responsibility. The choices leaders make now will shape not only their businesses but the future of work for generations to come.
+
+Sifting through the hype/doom claims to uncover hard facts is challenging, given how much is still unknown. And we can be sure that there is still a lot of change ahead of us. That is not an excuse, however, for doing some hard thinking about scenarios, options, opportunities, risks, and investments.
+
+That’s why we are launching a special initiative, the “Enterprise AI dialogue.” This will be a series of publications, interviews, and webinars designed to bring together global business, technology, and academic leaders across strategy, technology, organization, and operations to shape how leaders lead in the agentic age. We hope that this effort will help executives make informed choices based on practical lessons learned in the field and an evolving playbook for what it takes to succeed.
+
+Six parts of the CEO agenda
+One of the fundamental issues bedeviling leaders is a lack of clarity on where to focus their energies for AI and agentic. That is understandable considering how much is still unknown and how quickly the landscape is changing. But it also opens companies up to chasing after false promises and diffusing resources.
+
+The following agenda items can help bring some structure and discipline to the strategic process. In the spirit of providing a forum to animate discussions and solutions, consider them as provocations and assertions to be challenged and adapted as we learn and grow.
+
+The new knowledge worker: AI as a disruptive colleague
+AI is poised to recalibrate knowledge work in much the same way robots revolutionized manufacturing—only much faster. With once “human” tasks within AI’s grasp—judgment, multistep reasoning, orchestration, problem-solving, and even creativity—executives will need to rethink roles for people and structures that ensure ethical, effective human–AI collaboration. The true limiting factor will no longer be technology’s capabilities but humans’ ability to oversee and manage agents.
+
+Key questions:
+
+How do you reshape roles and responsibilities in a world where machines can think, orchestrate, decide, and create?
+How do you retain, manage, develop, and motivate human talent when AI becomes a central player in the workforce?
+How will you create and manage skills dynamically, providing continuous learning opportunities to counteract the shortening shelf life of skills?
+Talent management will need to quickly evolve to focus on skills rather than roles and to be clear on what the most effective human–agent collaboration models look like.
+
+Recalibrating distinctiveness: The erosion of competitive barriers
+As costs go down and capabilities go up, AI will lower entry barriers and enable new players to disrupt incumbents with unprecedented speed. Intellectual property and institutional expertise are increasingly at risk. Recalibrating the business to home in on true sources of competitive advantage—think data, technology, culture, and enterprise-wide capabilities—is critical.
+
+Key questions:
+
+What are the potential business benefits or material risks when my customers become empowered by their own agents to optimize customer outcomes instantly, continuously, and at close to no cost to them?
+In this environment, how can you protect and expand your sources of competitive advantage?
+How can leaders be transparent and fair, while avoiding short-term optimization at the cost of long-term benefits?
+How can culture and fostering a sense of belonging—dynamics that AI cannot replicate—be enhanced as critical differentiators to the business?
+The journey requires thoughtful investment and calibrated action to continually protect and enhance competitive advantage.
+
+Reimagining value: From efficiency to exponential value
+Agentic AI is not just about short-term productivity; it’s about reimagining how work gets done to spark innovation, transform customer experience, and elevate employee engagement while delivering sustained value. Think inside the box and companies will find themselves boxed out of the big gains that will shape businesses for the next ten years. The opportunities lie in finding answers to important questions, such as:
+
+How will customer behaviors change when they are equipped with their own AI agents?
+Where can AI’s capabilities solve challenges that once felt impossible, or open avenues to entirely new business models?
+What are the sources of competitive advantage that can be enhanced with—or undermined by—AI?
+Successful leaders will approach the future with a bold mindset of opportunity, rethinking their value proposition and redefining how to create value.
+
+Rewiring workflows: From horizontal to vertical deployments
+Our research shows that while almost 80 percent of organizations use gen AI in some way, the same percentage see no impact from it on the bottom line. The reason is often a focus on deploying tools and disjointed pilots: Many organizations start broadly and aim to raise individual competencies through copilots and chatbots rather than shifting collective performance. While these efforts are not wasted—they build fluency and readiness—true impact comes from thinking “AI inside,” where AI is embedded into a few high-value domains (verticals) and workflows are rewired end to end.
+
+Key questions:
+
+Where could vertical reinvention create a step change in your business?
+What is the operating model for an AI-first workflow, and how should it be supported?
+How can you architect AI models, pipelines, and systems for reuse and scalability across verticals?
+The leaders who act now will move beyond pilots and make AI central to how work is done and value is created.
+
+The rise of agentic organizations: Flatter, thinner, faster, and more fluid
+Current organization structures are functional, reflecting how to best manage knowledge workers. As humans and agents work side by side, organizations will need to pivot away from traditional functions and toward outcome-oriented models that are flatter, thinner, faster, and more fluid. Small cross-functional squads will fuse product vision with software delivery, harnessing AI to accelerate the journey from idea to impact. Shared ownership and real-time experimentation will become the norm.
+
+Key questions:
+
+What governance must be implemented to ensure accountability without slowing progress?
+How should you track progress and growth when productivity is no longer defined by time but by how many agents the business can effectively orchestrate?
+What does an optimally designed organization that harnesses the best of AI and human collaboration look like?
+Leaders should consider designing systems where human accountability and agent speed reinforce—not clash with—each other.
+
+Develop your learning superpower: Building for continuous adaptation
+The rapid pace of AI innovation presents a double-edged sword. While the opportunities are vast, so is uncertainty. In a world with near-zero marginal knowledge costs, success will depend on how well—and how quickly—organizations can learn and adapt. Learning and adapting are primarily cultural questions, but they will require putting in place capabilities, such as scalable, flexible technology infrastructures (for example, as AI meshes) that encourage and can respond to continual change.
+
+Key questions:
+
+How can organizations build a continuous improvement, “test-learn-adapt” mindset and culture?
+What is the right balance between open sourcing and building internally?
+How can you architect an organization that learns faster than your competitors?
+Having the necessary level of flexibility on the technology front means rethinking the build-versus-buy equation to prioritize custom infrastructure, multicloud deployments, and scalability.
+
+Digitally generated image of blue and white glass cubes connecting between each otherWe strive to provide individuals with disabilities equal access to our website. If you would like information about this content we will be happy to work with you. Please email us at: McKinsey_Website_Accessibility@mckinsey.comDigitally generated image of four glass panels linked by a web of wires, conveying the idea of a seamless exchangeWe strive to provide individuals with disabilities equal access to our website. If you would like information about this content we will be happy to work with you. Please email us at: McKinsey_Website_Accessibility@mckinsey.comDigitally generated image of a hexagonal grid, with individual tiles fitting together like a puzzle, forming a 3D structureWe strive to provide individuals with disabilities equal access to our website. If you would like information about this content we will be happy to work with you. Please email us at: McKinsey_Website_Accessibility@mckinsey.comDigitally generated image of flowing wiresWe strive to provide individuals with disabilities equal access to our website. If you would like information about this content we will be happy to work with you. Please email us at: McKinsey_Website_Accessibility@mckinsey.comDigitally generated imaged of a grid of squares merging into a single, cohesive, flat unitWe strive to provide individuals with disabilities equal access to our website. If you would like information about this content we will be happy to work with you. Please email us at: McKinsey_Website_Accessibility@mckinsey.comDigitally generated image of flat square discs twisting and turning, forming a fluid, three-dimensional shape, suggesting adaptabilityWe strive to provide individuals with disabilities equal access to our website. If you would like information about this content we will be happy to work with you. Please email us at: McKinsey_Website_Accessibility@mckinsey.com
+Your leadership mandate: Bold action, personal accountability
+AI is not a tech challenge or a project the CEO can delegate. CEOs and boards must personally develop AI fluency, experiment with technology, and launch at least one bold end-to-end transformation. In parallel, they have to rewire governance to balance speed with accountability and autonomy with oversight.
+
+Above all, leaders must navigate with a clear ethical compass—ensuring that AI progress creates long-term prosperity and trust, not just short-term gains.
+
+AI is not a choice; it is an inevitability. It demands a new kind of leadership—one that is bold, adaptive, and unafraid to challenge the status quo. The questions we pose in this series are not just academic; they are existential—not just for individual organizations, but for society at large.
+
+How relevant and useful is this article for you?
+
+
+
+
+
+About the author(s)
+The Enterprise AI dialogue initiative is a collaboration representing the views of McKinsey’s Knowledge Council.
+
+This article was edited by Barr Seitz, an editorial director in McKinsey’s New York office.
+
+To request a demo or follow-up with an expert in QuantumBlack Labs, our software development and R&D hub, please reach out to qb-info@mckinsey.com.
+
+Talk to us
+Explore a career with us
+Search openings
+Related Articles
+A group of closely clustered blue spheres with a conspicuous, larger yellow sphere in their midst.
+Article
+One year of agentic AI: Six lessons from the people doing the work
+Computer Neural Network Concept Image. Bright dots connected by glowing lines.
+Report
+Seizing the agentic AI advantage
+Neon contour lines undulating in a wave pattern.
+Article
+
+==========================================================================================
+
+The agentic organization: Contours of the next paradigm for the AI era
+Sign up for emails on new Artificial Intelligence articles
+
+Skip to main content
+AskMck-new-logoAskMck-close-icon
+AskMck-new-logo
+The agentic organization: Contours of the next paradigm for the AI era
+
+Share
+Print
+
+Download
+Save
+
+
+The agentic organization: Contours of the next paradigm for the AI era
+September 26, 2025 | Article
+
+
+Share
+Print
+
+Download
+Save
+Companies are moving toward a new paradigm of humans working together with virtual and physical AI agents to create value. We share lessons from early adopters—and what you can do next.
+
+DOWNLOADS
+Article (11 pages)
+AI is bringing the largest organizational paradigm shift since the industrial and digital revolutions (see sidebar, “The evolution of operating models”). This new paradigm unites humans and AI agents—both virtual and physical—to work side by side at scale at near-zero marginal cost. We call it the agentic organization.
+
+
+Byline
+About the authors
+McKinsey’s experience working with early adopters indicates that AI agents can unlock significant value. Organizations are beginning to deploy virtual AI agents along a spectrum of increasing complexity: from simple tools that augment existing activities to end-to-end workflow automation to entire “AI-first” agentic systems. In parallel, physical AI agents are emerging. Companies are making strides in developing “bodies” for AI, such as smart devices, drones, self-driving vehicles, and early attempts at humanoid robots. These machines allow AI to interface with the physical world.
+
+
+Share
+
+Sidebar
+The evolution of operating models
+The agentic organization will be built around five pillars of the enterprise: business model; operating model; governance; workforce, people, and culture; and technology and data (Exhibit 1). Imagine, for instance, the bank of tomorrow: When a customer wants to buy a house, a personal AI concierge activates a series of agentic workflows to serve the buyer. A real estate AI agent suggests properties, while a mortgage underwriting agent tailors offers based on the customer’s financial profile. Compliance agents ensure that the deal adheres to bank policies, and a contracting agent finalizes agreements before another agent fulfills the loan. All these workflows are overseen by an agentic team of human supervisors, mortgage experts, and AI-empowered frontline employees. In some cases, the bank could even extend its AI-powered services into furnishing, renovations, energy upgrades, and more. The bank becomes a network of agentic teams—an agentic organization.
+
+Exhibit 1
+AI is leading the largest organizational paradigm shift since the Industrial and Digital Revolutions.
+We strive to provide individuals with disabilities equal access to our website. If you would like information about this content we will be happy to work with you. Please email us at: McKinsey_Website_Accessibility@mckinsey.com
+In this article, we share early signals from our work with pioneering companies, insights from tech leaders and investors, and the questions executives are asking us. The agentic organization paradigm will undoubtedly evolve, but today’s leaders cannot wait for perfect clarity. In this article, we point leaders to where they can act now to shape the new era—refining their operating models to create more value and rewiring for an AI-first approach—instead of waiting to be shaped by it. 
+
+Five pillars of the agentic organization
+Close up image of a hand holding a smartphone with digital shopping cards floating around it.We strive to provide individuals with disabilities equal access to our website. If you would like information about this content we will be happy to work with you. Please email us at: McKinsey_Website_Accessibility@mckinsey.comA 3D abstract image of digital glowing hexagons of varying heights networked together.We strive to provide individuals with disabilities equal access to our website. If you would like information about this content we will be happy to work with you. Please email us at: McKinsey_Website_Accessibility@mckinsey.comImage of a person using an AI chatbot while working.We strive to provide individuals with disabilities equal access to our website. If you would like information about this content we will be happy to work with you. Please email us at: McKinsey_Website_Accessibility@mckinsey.comA futuristic motion-filled image with light traces showing a curving path featuring light blue guardrails along the tracks.We strive to provide individuals with disabilities equal access to our website. If you would like information about this content we will be happy to work with you. Please email us at: McKinsey_Website_Accessibility@mckinsey.comImage of a hand touching glowing pixels on a screen.We strive to provide individuals with disabilities equal access to our website. If you would like information about this content we will be happy to work with you. Please email us at: McKinsey_Website_Accessibility@mckinsey.com
+1. Business model
+In the agentic era, companies will gain a competitive advantage by getting closer to customers via AI channels to offer real-time hyperpersonalization, streamlining processes to become AI-first, and building a walled garden of proprietary data as their superpower. AI-native start-ups and agentic companies can potentially disrupt industries, with a fundamentally different level of productivity (revenue per employee), cost decoupled from growth, and greater speed to market and innovation.
+
+
+AI-native channels enable hyperpersonalization
+Consumers are already bypassing shops, apps, and search engines in favor of AI-native interfaces such as ChatGPT. In the future, every consumer could have a low-cost AI personal assistant. One European utility provider has rolled out a multimodal AI assistant to its three million customers. It significantly reduced average handling times, boosted customer satisfaction, improved response speed, and resolved more calls without a human. These assistants won’t just respond; they are personal concierges that will negotiate with other agents 24/7, continuously learning from user behavior and market signals to generate ever-evolving, hyperpersonalized products. This also unlocks new opportunities for the ecosystem economy, in which companies that own customer contact can grow by meeting various customer needs beyond their traditional business model and industry boundaries.
+
+
+AI-first workflows drive marginal costs toward the cost of compute
+Banks already run mortgage and compliance processes with agent squads. Insurers are reinventing claims and underwriting, while reimagining themselves as AI-native. Telcos are using agents in customer service and beyond. One global bank’s “agent factory” manages know-your-customer processes with ten agent squads, which has helped achieve a substantial positive impact on the quality and consistency of output. Another bank has used humans to oversee squads of AI agents in modernizing its legacy core systems, enabling up to 50 percent reductions in time and effort. This is not automation as usual on top of existing processes—it’s a redesign of end-to-end processes with humans “above the loop” for strategic oversight, with potential to bring the marginal cost toward the cost of compute. Going forward, most, if not all, processes can be reimagined as AI-first, with humans and traditional IT systems selectively introduced back in the loop or above the loop.
+
+
+Proprietary data becomes a key differentiator
+If today’s AI is “an intern with the internet in its pocket,” tomorrow’s edge will come from the walled data gardens that the public internet doesn’t offer. Companies can outperform their competition by continuously capturing and refining unique, consented, proprietary data—such as streams of customer behavior, product usage, and sensor data—and converting them into differentiating personalized products and processes. AI can also help by accelerating the build-up of data foundations and data products, as well as data-quality improvements.
+
+2. Operating model
+In the agentic era, how organizations are built and operate will evolve as much as the products or services they deliver. Work and workflows will be reimagined as AI-first, and operating models will evolve to flat networks of empowered, outcome-aligned agentic teams.
+
+
+Work and workflows will be reimagined as AI-first
+The operating model of the agentic era will be anchored around reimagined AI-first workflows, with humans and IT systems selectively reintroduced in AI-native design. At a European automaker and a public sector organization, squads of agents are reverse-engineering and modernizing legacy systems while humans steer and validate work. In product development, agents can gather feedback, analyze data, test features, and even run campaigns. Humans will be mostly positioned above the loop to steer and direct outcomes and selectively within the loop where human contact matters.
+
+
+Outcome-aligned agentic teams will be organizational building blocks
+Traditional organizations have been built around functional silos. Digital companies have cross-functional product teams but are still constrained by handovers and human team size limitations, such as the two-pizza team1 and Dunbar’s number.2
+
+In the agentic organization, structure will pivot to small, outcome-focused agentic teams. An agentic team—a smaller group of multidisciplinary humans who own and supervise the underlying AI workflows—can be organized to deliver clear end-to-end business outcomes covering the full functional value chain of marketing, product management, technology, data, and operations. In our experience, a human team of two to five people can already supervise an agent factory of 50 to 100 specialized agents running an end-to-end process such as onboarding a customer, launching a product, or closing the books. Agentic AI can extend the scope and autonomy of a product team more than ever.
+
+
+Winners orchestrate flat networks of agentic teams
+Proliferation of AI agents without the right context, steering, and orientation can be a recipe for chaos. Winning operating models of the future will empower agentic teams, with flat decision and communication structures that operate with high context sharing and alignment across agentic teams to ensure they move in sync. Organization charts (based on traditional hierarchical delegation) will pivot toward agentic networks or work charts (based on exchanging tasks and outcomes).3 Finally, agentic networks are not necessarily limited to the boundaries of a single organization, and different outcomes may be sourced from different parties, opening up new B2B opportunities.
+
+3. Governance
+In the agentic organization, governance cannot remain a periodic, paper-heavy exercise. As agents operate continuously, governance must become real time, data driven, and embedded—with humans holding final accountability.
+
+
+Decision-making accelerates with real-time data
+Traditional budgeting, planning, and performance management cycles are too slow for AI-first workflows. Early movers are experimenting with “agentic budgeting,” in which AI agents propose budgets, scenario agents run forecasts, and reporting agents provide real-time insights. Finance leaders shift from collecting spreadsheets to interpreting signals, stress-testing scenarios, and engaging directly with the business.
+
+
+Agents control agents through embedded guardrails
+Just as DevSecOps (development, security, and operations) embedded automated checks into digital delivery, agentic organizations will embed control agents into workflows. Critic agents will challenge outputs, guardrail agents will enforce policy, and compliance agents will monitor regulation. Every action can be logged and explained in real time—from data privacy to financial thresholds to brand voice. An AI governance framework across the life cycle of AI agents—from agent discovery and initiation to decommissioning—can balance speed and scale with the required security and control mechanisms.
+
+
+Human accountability and oversight remain
+Human accountability and oversight will remain essential, but their nature will change. Rather than conduct line-by-line reviews, compliance officers and leaders will define policies, monitor outliers, and adjust the level of human involvement. The challenge is finding the sweet spot: enough oversight to manage risk without pulling agents back to human speed. Companies that get this balance right will capture more of the agentic advantage. Ultimately, the scale of agentic adoption will be capped by how much oversight capacity humans can provide—making governance itself a potential bottleneck to productivity.
+
+4. Workforce, people, and culture
+In the agentic organization, humans will move from executing activities to owning and steering end-to-end outcomes. That shift demands new profiles with different skills and a culture that provides cohesion and purpose.
+
+
+The hybrid agentic workforce needs a new talent system
+As agents take on execution, people will increasingly define goals, make trade-offs, and steer outcomes. This will change how companies plan for a hybrid workforce, whom they hire (or borrow), how they deploy human or AI talent, and how they measure success. HR systems not only track human employees but also are a repository of agents and agentic workflows. Performance management anchored in task completion will give way to systems that track how well people orchestrate agents, unlock value, and deliver outcomes. In this new paradigm, the talent system itself must be rethought—from career paths to incentives to leadership models.
+
+
+New talent profiles with different skills emerge
+In our work with pioneering organizations, we see AI agents replacing tasks historically handled by knowledge workers, such as analyzing documents and creating APIs. At the same time, we see rising demand for other skills—for example, deep problem-solving with an end-to-end lens, application of system design, and the ability to apply pattern recognition to edge cases where agents fail.
+
+Three roles are emerging as humans work alongside agents (Exhibit 2):
+
+M-shaped supervisors: broad generalists fluent in AI, orchestrating agents and the hybrid workforce across domains
+T-shaped experts: deep specialists who reimagine workflows, handle exceptions, and safeguard quality
+AI-augmented frontline workers: employees in sales, service, HR, or operations who spend less time on systems and more time with humans
+New talent profiles for supervisors, specialists, and frontline workers will emerge in the agentic organization. 
+Leaders themselves will also evolve. CEOs, product officers, and compliance heads will increasingly need the technology fluency once expected only of chief information officers. Filling these roles will require upskilling and reskilling at scale. Early evidence shows that employees without technical backgrounds can learn to manage agentic workflows as quickly as trained engineers. Career paths and performance systems will need to adapt as “boxes and lines” give way to ecosystems of human and digital skills. As these profiles take hold, the constructs of “organization” and “employee” will become more fluid, with ecosystems of human and digital talent blending inside and outside an organization.
+
+
+Culture acts as glue and ethical compass
+Culture will become both the operating glue and the ethical compass of the agentic organization. Pioneering agentic organizations highlight the need for orchestration—to align teams around shared context and outcomes, identify the right mix of human and AI capabilities (as not everything needs agentic AI), and build trust between humans and agents. The culture compass embeds values and long-term purpose into agentic systems, so companies don’t chase short-term efficiency at the expense of cohesion and trust. Early pioneers show that clarity, decisive leadership, and continuous learning are critical—but what will differentiate winners is their ability to preserve cohesion and identity while transforming at pace.
+
+5. Technology and data
+In the agentic organization, technology and data will get democratized, supported by an agentic AI mesh. Agent-to-agent protocols will make integration across systems, machines, and humans easier and cheaper. Successful scalers will balance build-versus-buy decisions based on sources of distinctiveness and competitive advantage, avoiding technology or vendor lock-in so they can adapt quickly to a fast-evolving offering landscape.
+
+
+Distributed ownership of IT and data becomes feasible
+In the digital era, technology and data systems evolved from centralized monoliths and databases sitting far from the business toward microservices and data products sitting close to the business. This required significant software and data engineering expertise to design, develop, and maintain the underlying technology and data. In the emerging agentic age, business-side employees will be able to independently create software assets and manage data through agentic AI, which automates the software development life cycle (SDLC) with oversight from deep specialists. Early adopters have seen productivity at least double, with employees from diverse backgrounds—such as a French literature graduate in one of our teams—proving as capable as software engineers in building agentic workflows.
+
+To scale this transformation responsibly, organizations must adopt agentic platforms and architectures, such as an agentic AI mesh. These platforms provide reusable, high-performing “atomic” agents and data products equipped with technical safety guardrails to prevent buildup of technical debt or cybersecurity risks, while unlocking unprecedented levels of democratization and innovation.
+
+
+Agent-to-agent protocols ease interactions and integrations
+Agent-to-agent protocols are redefining interactions between humans, agents, IT systems, and devices. Rather than relying on traditional IT system integrations such as middleware and APIs that require heavy programming and custom system-to-system connections, agent-to-agent protocols enable systems to use agents to communicate with other systems. By moving to agent-to-agent dialogue that sits above the underlying system complexity, organizations can integrate legacy systems, cloud platforms, and even machines such as drones into cohesive workflows more quickly and at lower cost. More important, this allows for faster experimentation—in which new capabilities can be tested, scaled, or deprecated without months of engineering effort.
+
+
+Dynamic sourcing becomes critical
+Many business-critical platforms were historically built in-house or selected in rigorous sourcing processes, with multiyear implementation transformations. These systems were intended to remain largely stable to secure competitiveness for decades. A much more flexible strategy will be needed in the agentic age. Large language models and AI products are evolving so fast that locking in one solution or vendor can lead to technology that is outdated in a matter of weeks. At the same time, organizations will need to wall in proprietary organizational context, institutional knowledge, and nonpublic data for competitiveness. This requires architecture that separates the agentic structure, logic, and data from the underlying vendor landscape.
+
+Agentic organization
+Agentic organization
+Capture enterprise-wide value from AI and agentic technologies
+
+Learn more
+How to start the journey
+The most frequent question we heard in our discussions with executives was, “How do I start?” Executives wonder how to create a North Star vision without clarity on what the future holds; how to assess maturity and upgrade needs for data, technical, and governance foundations; how to set priorities for value and feasibility; how to bring the organization along in terms of skills and mindset; and how to scale faster than rivals to create a competitive advantage. The clear and present danger is ending up with “more pilots than Lufthansa,” being disconnected from value drivers, seeing AI everywhere but in your profit-and-loss statements, or ending up with PR fiascos.
+
+Building on our transformation experiences, we believe that companies that want to secure a competitive advantage in developing an agentic organization should think boldly, move fast, and go deep. In the journey to become an agentic AI leader, executives will need a different mindset to get to a coherent set of choices and actions across the 15 themes we have laid out in this article (Exhibit 3).
+
+Exhibit 3
+
+We strive to provide individuals with disabilities equal access to our website. If you would like information about this content we will be happy to work with you. Please email us at: McKinsey_Website_Accessibility@mckinsey.com
+We encourage leaders to think through three radical shifts to make a step change in how to transform for the agentic era:
+
+From linear to exponential: While technology develops exponentially, organizations and operating models typically evolve linearly, which can limit how much value an organization can ultimately capture. Don’t let this happen. Leadership teams will need to take bold stances in adapting operating models toward the agentic organization—replacing functional silos with cross-functional autonomous agentic teams, redesigning incentives and support processes to enable the change, and investing in required capabilities.
+From technology-forward to future-back: Delegating the agentic transformation to your technology leader, as you would with a software deployment, will not suffice. Leaders need to envision the organization of the future, its full value potential with AI-first processes and a hybrid human–agent organization—and then work backward to identify the places to begin. You can only learn by doing, not by reading books or talking about it on the golf course. Bringing this to life by boldly reimagining one end-to-end domain will go a long way in building the organization’s learning muscle. And in parallel, leaders should start planning for and building the scaling enablers beyond their first lighthouse.
+From threat to opportunity: Leaders may feel apprehension about agentic AI’s impact on day-to-day operations. It is critical for executives to continuously engage with employees about the new possibilities that this technology can unlock, not just for the organization’s growth and purpose, but also for them as professionals. Overinvesting in upskilling beyond basic literacy—as well as change management, incentives, budget, communications, and performance management to support the transition—will help pave the way.
+
+Organize to Value
+Build your operating model with value at the core
+
+Learn more
+Concretely, leadership teams can start by taking these steps: making agentic AI a prominent part of the top team agenda; outlining the CEO’s vision for creating an agentic organization; ramping up an AI center of excellence; upskilling people; and rewiring one or two lighthouse domains1 to launch agentic processes quickly and “learn live.”
+
+Organizational paradigms do coexist: 89 percent of organizations still live in the industrial age, while 9 percent have agile or product and platform operating models from the digital age, and only 1 percent act as a decentralized network. But the time has come for organizations to move as quickly as possible toward the new agentic paradigm to gain a significant competitive advantage or risk being left behind.
+
+Many factors will influence the pace of adoption, including the development of AI models, availability of computing power, progress in robotics, changes in regulations, societal understanding and acceptance, and the human appetite for risk and change. While our insights will evolve along with AI technology in the months and years to come, we are certain that the organizations that adapt and learn faster will be the early winners in this agentic era.
+
+How relevant and useful is this article for you?
+
+
+
+
+
+About the author(s)
+Alexander Sukharevsky is a senior partner in McKinsey’s London office; Alexis Krivkovich is a senior partner in the Bay Area office; Arne Gast is a senior partner in the Amsterdam office, where Arsen Storozhev is a partner; Dana Maor is a senior partner in the Tel Aviv office; Deepak Mahadevan is a partner in the Brussels office; Lari Hämäläinen is a senior partner in the Seattle office; and Sandra Durth is a partner in the Cologne office.
+
+The authors wish to thank Ani Kelkar, Dave Kerr, Gerardo de Geest, Julie Goran, Klemens Hjartar, Mikhail Savin, Niels Geesing, Niels van Zijl, Olli Salo, Roman Galeev, Ulf Schrader, and Vito Di Leo for their contributions to this article.
+
+This article was edited by Eric Quiñones, a senior editor in the New Jersey office.
+
+Talk to us
+Explore a career with us
+Search openings
+Related Articles
+The executive's AI playbook 
+Interactive
+The executive's AI playbook
+Image of a hand tracing a light circle in the air
+Article - McKinsey Quarterly
+Why agents are the next frontier of generative AI
+Sign up for emails on new Organization articles
