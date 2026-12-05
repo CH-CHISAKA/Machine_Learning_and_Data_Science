@@ -1,0 +1,9 @@
+# Week 12 - Time Series Analysis
+# Tested with Python 3.13; statsmodels 0.14.5+ is required with recent SciPy versions.
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+statsmodels>=0.14.5
+scipy>=1.11
+jinja2>=3.1        # pandas Styler tables
+jupyterlab>=4.0
