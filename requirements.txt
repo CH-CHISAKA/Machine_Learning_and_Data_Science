@@ -18,3 +18,7 @@ torch
 
 # Generative AI and diffusion models
 diffusers
+
+
+# Statistical modeling and econometrics libraries
+statsmodels
