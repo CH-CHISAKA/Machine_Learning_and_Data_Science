@@ -1,0 +1,275 @@
+{
+  "test_years": [
+    2015,
+    2024
+  ],
+  "rows": {
+    "features": 926,
+    "test": 260,
+    "series": 26,
+    "official_test": 161
+  },
+  "viable_mape": 20.0,
+  "best": "Persistence (last year)",
+  "best_official": "Random forest",
+  "scores": {
+    "Persistence (last year)": {
+      "n": 260,
+      "mape": 14.20356,
+      "mdape": 6.25304,
+      "within_20pct": 0.81538,
+      "skill": 0.0,
+      "wins": null,
+      "p_vs_persistence": null,
+      "viable": true,
+      "adds_skill": false
+    },
+    "Three-year mean": {
+      "n": 260,
+      "mape": 16.69538,
+      "mdape": 8.42026,
+      "within_20pct": 0.77692,
+      "skill": -0.17544,
+      "wins": 0.42692,
+      "p_vs_persistence": 0.03032,
+      "viable": true,
+      "adds_skill": false
+    },
+    "Linear trend (10 years)": {
+      "n": 260,
+      "mape": 24.72311,
+      "mdape": 12.77561,
+      "within_20pct": 0.66154,
+      "skill": -0.74063,
+      "wins": 0.28462,
+      "p_vs_persistence": 0.0,
+      "viable": false,
+      "adds_skill": false
+    },
+    "Ridge regression": {
+      "n": 260,
+      "mape": 14.74374,
+      "mdape": 6.9755,
+      "within_20pct": 0.82308,
+      "skill": -0.03803,
+      "wins": 0.45769,
+      "p_vs_persistence": 0.24838,
+      "viable": true,
+      "adds_skill": false
+    },
+    "Random forest": {
+      "n": 260,
+      "mape": 14.56602,
+      "mdape": 7.09745,
+      "within_20pct": 0.80385,
+      "skill": -0.02552,
+      "wins": 0.42308,
+      "p_vs_persistence": 0.09345,
+      "viable": true,
+      "adds_skill": false
+    },
+    "Gradient boosting": {
+      "n": 260,
+      "mape": 15.06391,
+      "mdape": 8.14095,
+      "within_20pct": 0.80385,
+      "skill": -0.06057,
+      "wins": 0.41923,
+      "p_vs_persistence": 0.03833,
+      "viable": true,
+      "adds_skill": false
+    },
+    "Ensemble (ridge + forest + boosting)": {
+      "n": 260,
+      "mape": 14.56997,
+      "mdape": 7.50363,
+      "within_20pct": 0.80385,
+      "skill": -0.0258,
+      "wins": 0.44615,
+      "p_vs_persistence": 0.22395,
+      "viable": true,
+      "adds_skill": false
+    },
+    "Random forest, history only": {
+      "n": 260,
+      "mape": 14.40292,
+      "mdape": 7.35584,
+      "within_20pct": 0.81154,
+      "skill": -0.01404,
+      "wins": 0.45385,
+      "p_vs_persistence": 0.44501,
+      "viable": true,
+      "adds_skill": false
+    }
+  },
+  "scores_official": {
+    "Persistence (last year)": {
+      "n": 161,
+      "mape": 17.52649,
+      "mdape": 8.70831,
+      "within_20pct": 0.76398,
+      "skill": 0.0,
+      "wins": null,
+      "p_vs_persistence": null,
+      "viable": true,
+      "adds_skill": false
+    },
+    "Three-year mean": {
+      "n": 161,
+      "mape": 20.48215,
+      "mdape": 10.79742,
+      "within_20pct": 0.71429,
+      "skill": -0.16864,
+      "wins": 0.44099,
+      "p_vs_persistence": 0.22775,
+      "viable": false,
+      "adds_skill": false
+    },
+    "Linear trend (10 years)": {
+      "n": 161,
+      "mape": 29.26814,
+      "mdape": 15.81833,
+      "within_20pct": 0.61491,
+      "skill": -0.66994,
+      "wins": 0.29814,
+      "p_vs_persistence": 0.0,
+      "viable": false,
+      "adds_skill": false
+    },
+    "Ridge regression": {
+      "n": 161,
+      "mape": 17.81592,
+      "mdape": 9.44061,
+      "within_20pct": 0.76398,
+      "skill": -0.01651,
+      "wins": 0.52795,
+      "p_vs_persistence": 0.80209,
+      "viable": true,
+      "adds_skill": false
+    },
+    "Random forest": {
+      "n": 161,
+      "mape": 17.418,
+      "mdape": 9.78717,
+      "within_20pct": 0.75155,
+      "skill": 0.00619,
+      "wins": 0.48447,
+      "p_vs_persistence": 0.76964,
+      "viable": true,
+      "adds_skill": false
+    },
+    "Gradient boosting": {
+      "n": 161,
+      "mape": 17.80789,
+      "mdape": 8.6529,
+      "within_20pct": 0.74534,
+      "skill": -0.01606,
+      "wins": 0.49068,
+      "p_vs_persistence": 0.93342,
+      "viable": true,
+      "adds_skill": false
+    },
+    "Ensemble (ridge + forest + boosting)": {
+      "n": 161,
+      "mape": 17.45717,
+      "mdape": 9.35924,
+      "within_20pct": 0.75155,
+      "skill": 0.00396,
+      "wins": 0.52174,
+      "p_vs_persistence": 0.47369,
+      "viable": true,
+      "adds_skill": false
+    },
+    "Random forest, history only": {
+      "n": 161,
+      "mape": 17.66227,
+      "mdape": 9.55315,
+      "within_20pct": 0.75155,
+      "skill": -0.00775,
+      "wins": 0.49068,
+      "p_vs_persistence": 0.92403,
+      "viable": true,
+      "adds_skill": false
+    }
+  },
+  "by_crop": {
+    "beans": {
+      "Persistence (last year)": 8.66022,
+      "Three-year mean": 11.56526,
+      "Linear trend (10 years)": 13.3251,
+      "Ridge regression": 9.75888,
+      "Random forest": 10.31469,
+      "Gradient boosting": 10.88689,
+      "Ensemble (ridge + forest + boosting)": 10.17818,
+      "Random forest, history only": 9.69529
+    },
+    "lettuce": {
+      "Persistence (last year)": 49.28019,
+      "Three-year mean": 57.29614,
+      "Linear trend (10 years)": 91.11284,
+      "Ridge regression": 46.40987,
+      "Random forest": 45.07342,
+      "Gradient boosting": 43.88479,
+      "Ensemble (ridge + forest + boosting)": 44.86123,
+      "Random forest, history only": 46.02296
+    },
+    "maize": {
+      "Persistence (last year)": 8.32538,
+      "Three-year mean": 9.93963,
+      "Linear trend (10 years)": 16.17773,
+      "Ridge regression": 8.61414,
+      "Random forest": 8.67508,
+      "Gradient boosting": 8.99707,
+      "Ensemble (ridge + forest + boosting)": 8.39671,
+      "Random forest, history only": 8.67791
+    },
+    "potatoes": {
+      "Persistence (last year)": 13.58919,
+      "Three-year mean": 18.40495,
+      "Linear trend (10 years)": 27.68342,
+      "Ridge regression": 15.33686,
+      "Random forest": 15.60258,
+      "Gradient boosting": 17.09444,
+      "Ensemble (ridge + forest + boosting)": 15.79535,
+      "Random forest, history only": 15.03883
+    },
+    "spinach": {
+      "Persistence (last year)": 20.48356,
+      "Three-year mean": 24.62721,
+      "Linear trend (10 years)": 32.50308,
+      "Ridge regression": 19.52143,
+      "Random forest": 19.6325,
+      "Gradient boosting": 22.26335,
+      "Ensemble (ridge + forest + boosting)": 20.38012,
+      "Random forest, history only": 21.36792
+    },
+    "tomatoes": {
+      "Persistence (last year)": 13.35996,
+      "Three-year mean": 11.08027,
+      "Linear trend (10 years)": 16.99092,
+      "Ridge regression": 13.74736,
+      "Random forest": 12.27664,
+      "Gradient boosting": 11.95165,
+      "Ensemble (ridge + forest + boosting)": 12.49902,
+      "Random forest, history only": 12.11798
+    }
+  },
+  "best_by_crop": {
+    "beans": "Persistence (last year)",
+    "lettuce": "Gradient boosting",
+    "maize": "Persistence (last year)",
+    "potatoes": "Persistence (last year)",
+    "spinach": "Ridge regression",
+    "tomatoes": "Three-year mean"
+  },
+  "importance": {
+    "d_lag1": 0.01274,
+    "d_trend": 0.00361,
+    "cv_recent": 0.00078,
+    "imputed_lag1": 0.00077,
+    "d_lag2": 0.00075,
+    "Crop and country": 0.00025,
+    "Season climate": 0.0002,
+    "year_c": 0.0
+  }
+}

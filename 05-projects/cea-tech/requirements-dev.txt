@@ -1,0 +1,11 @@
+-r requirements.txt
+pytest>=8
+mypy>=1.10
+pandas-stubs
+# notebooks (notebooks/README.md)
+ipykernel>=6.29
+nbformat>=5.10
+nbclient>=0.10
+matplotlib>=3.8
+# paper (paper/build_paper.py)
+reportlab>=4.0

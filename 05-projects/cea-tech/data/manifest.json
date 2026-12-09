@@ -1,0 +1,24 @@
+{
+  "fetched_utc": "2026-12-02T20:47:46+00:00",
+  "sources": {
+    "yields": {
+      "name": "FAOSTAT Crops and livestock products (QCL)",
+      "url": "https://fenixservices.fao.org/faostat/static/bulkdownloads/Production_Crops_Livestock_E_Africa.zip",
+      "licence": "CC BY 4.0 (FAO)",
+      "rows": 1404
+    },
+    "population": {
+      "name": "World Bank WDI SP.POP.TOTL",
+      "url": "https://api.worldbank.org/v2/country/.../indicator/SP.POP.TOTL",
+      "licence": "CC BY 4.0",
+      "rows": 384
+    },
+    "climate_daily": {
+      "name": "NASA POWER daily agro-climatology",
+      "url": "https://power.larc.nasa.gov/api/temporal/daily/point",
+      "licence": "Free, no restrictions (NASA)",
+      "rows": 289278,
+      "et0": "FAO-56 Penman-Monteith, computed in agritwin/et0.py"
+    }
+  }
+}

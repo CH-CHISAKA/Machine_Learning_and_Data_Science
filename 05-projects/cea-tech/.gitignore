@@ -1,0 +1,22 @@
+# Runtime state (per-browser UI storage) and caches
+.nicegui/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+._*
+# Raw downloads cached by scripts/fetch_data.py (the processed parquet files are kept)
+data/raw/
+archive/*/data/raw/
+
+# Paper build intermediates (equation images); paper.pdf and paper.tex are kept
+paper/build/
+
+understanding.md
+build_paper.py
+content.py
+paper.tex
+figures.py
+
+archive/

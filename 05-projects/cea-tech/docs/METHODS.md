@@ -69,11 +69,17 @@ Daily loop for one crop, site and sowing date (`agritwin/twin.py`):
 4. Heat: mid-season days with Tmax above the threshold.
 
 Yield = Y_att × [1 − Ky (1 − ETa/ETc)] × (1 − 0.5 × hot mid-season share). Modes: rainfed (rain only), irrigated
-(refill to field capacity when depletion + ETc would pass RAW), protected (no water or heat stress; water supplied =
-ETc). A crop that has not matured within 300 days yields zero.
+(refill to field capacity when depletion + ETc would pass RAW), protected (a greenhouse: water supplied = ETc, ET0 × 0.7 inside, daily mean +3 °C but held 8 °C below the heat
+threshold by venting, so no water or heat stress). A crop that has not matured within 300 days yields zero.
+
+What-if inputs: `rain_change` scales daily rain; `warming` adds °C to every day and raises ET0 by 3 % per °C.
+
+Explanations: the twin splits the lost harvest into dry soil, heat and not ripening in time (`Season.losses`). For
+forecasts, ridge regression is linear, so `models.explain` splits each prediction exactly into the push of each input
+group (coefficient × scaled input), shown as % change on last year's harvest.
 
 Assumptions: soil 140 mm/m, heat penalty 0.5, attainable yields (maize 8, beans 2.5, potatoes 30, tomatoes 50,
-lettuce 30, spinach 20 t/ha), thermal time to maturity. The protected mode uses outdoor ET0, a simplification.
+lettuce 30, spinach 20 t/ha), thermal time to maturity, and the greenhouse factors above (0.7, +3 °C, 8 °C venting margin, 3 % ET0 per °C).
 
 ## 5. Reproduce
 

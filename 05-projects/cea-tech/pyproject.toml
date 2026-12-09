@@ -1,0 +1,27 @@
+[project]
+name = "agritwin-east-africa"
+version = "2.0.0"
+description = "Yields, climate and water for six East African crops: simple algorithms, machine learning and a season twin"
+requires-python = ">=3.11,<3.14"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+addopts = "-p no:cacheprovider -q"
+filterwarnings = [
+    "ignore:The 'generic' unit for NumPy timedelta:DeprecationWarning",   # raised inside pandas
+    "ignore:Using `httpx` with `starlette.testclient`",                    # raised inside starlette
+]
+
+[tool.ruff]
+line-length = 125
+target-version = "py311"
+exclude = ["._*", "archive"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I"]
+ignore = ["E731", "B023", "B008"]
+
+[tool.ruff.lint.per-file-ignores]
+"agritwin/ui/*.py" = ["E501"]   # long HTML and label strings
+"notebooks/*.ipynb" = ["E402", "E501", "E702"]   # compact plotting lines   # imports follow the shared setup cell; wide display tables
